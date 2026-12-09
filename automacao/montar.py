@@ -29,9 +29,11 @@ for i, ((a, b, _), l) in enumerate(zip(vozes, R["linhas"])):
     open(f"{tmp}/s{i}.txt","w").write(l["pt"])
     dt += f",drawtext=fontfile={FONT}:textfile={tmp}/s{i}.txt:fontsize=58:fontcolor=white:box=1:boxcolor=black@0.65:boxborderw=22:x=(w-text_w)/2:y=1650:enable='between(t,{a-0.1:.2f},{b+0.25:.2f})'"
 open(f"{tmp}/t.txt","w").write(R["titulo"])
+open(f"{tmp}/t2.txt","w").write("Procure no Roblox!")
 vf = (f"[0:v]fps=30,split[a][b];[a]scale=-2:1920,crop=1080:1920,boxblur=28:3,eq=brightness=-0.1[bg];"
-      f"[b]scale=1080:-2[fg];[bg][fg]overlay=0:(H-h)/2,drawtext=fontfile={FONT}:textfile={tmp}/t.txt:fontsize=64:"
-      f"fontcolor=#FFC83D:borderw=4:bordercolor=black:x=(w-text_w)/2:y=170{dt}[v];"
+      f"[b]scale=1080:-2[fg];[bg][fg]overlay=0:(H-h)/2,drawtext=fontfile={FONT}:textfile={tmp}/t.txt:fontsize=72:"
+      f"fontcolor=#FFC83D:borderw=5:bordercolor=black:x=(w-text_w)/2:y=150,"
+      f"drawtext=fontfile={FONT}:textfile={tmp}/t2.txt:fontsize=44:fontcolor=white:borderw=4:bordercolor=black:x=(w-text_w)/2:y=245{dt}[v];"
       f"[1:a]volume=0.5,atrim=0:{T}[m];[2:a]volume=1.4[n];[m][n]amix=inputs=2:duration=longest:normalize=0,alimiter=limit=0.95[aout]")
 subprocess.run(["ffmpeg","-nostdin","-y","-v","error","-i",R["fonte"],"-stream_loop","-1","-i",f"{AQUI}/musica.wav","-i",f"{tmp}/nar.wav",
   "-filter_complex",vf,"-map","[v]","-map","[aout]","-t",f"{fim:.2f}","-c:v","libx264","-preset","veryfast","-crf","21",
