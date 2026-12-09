@@ -34,9 +34,20 @@ Depois de publicar, usar o título `🪨 NOOB vs 🔥 999,999X MINER! [v1.1]` e 
 📋 Check your streak and tomorrow's reward in the goals menu!
 ```
 
+**Rodada de teste (2026-12-08, disparo manual)**
+- A v1.1 continuava no place. Novo teste rápido em Play: dados carregaram, login pago, sem erros no console.
+- Nova tentativa de publicar: clique do mouse bloqueado outra vez (UIPI). Acesso ao Studio no controle do computador foi concedido.
+- `universe:read` funcionou. `universe:write` não foi testado, porque título e descrição só mudam depois de publicar.
+- Nenhuma melhoria nova foi empilhada enquanto a v1.1 não está ao vivo.
+
 **Ideias para a próxima vez**
 - Publicar a v1.1 e atualizar título/descrição, se ainda estiver pendente (conferir com o dono).
 - Marcador (badge) no botão Metas quando houver novidade.
 - Conferir os painéis em tela de celular (Device Simulator).
 - A interface do jogo está em português, mas título e descrição são em inglês: avaliar tradução com o dono.
 - Contagem regressiva do próximo evento (Hora do Ouro, baú, Golem) na tela, se ainda não houver.
+
+## v1.0 — base atual (registrada em 2026-12-08)
+
+- 96 pets, 10 picaretas, eventos (Hora do Ouro, baús, chefe Golem), combate PvE e indicador da próxima área.
+- Título e descrição no Roblox já mostram v1.0.
