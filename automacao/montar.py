@@ -27,7 +27,7 @@ w.write(f"{tmp}/nar.wav", SR, (np.clip(nar[:int(T*SR)],-1,1)*32767).astype(np.in
 dt = ""
 for i, ((a, b, _), l) in enumerate(zip(vozes, R["linhas"])):
     open(f"{tmp}/s{i}.txt","w").write(l["pt"])
-    dt += f",drawtext=fontfile={FONT}:textfile={tmp}/s{i}.txt:fontsize=58:fontcolor=white:box=1:boxcolor=black@0.65:boxborderw=22:x=(w-text_w)/2:y=1650:enable='between(t,{a-0.1:.2f},{b+0.25:.2f})'"
+    dt += f",drawtext=fontfile={FONT}:textfile={tmp}/s{i}.txt:fontsize=42:fontcolor=white:box=1:boxcolor=black@0.65:boxborderw=22:x=(w-text_w)/2:y=1650:enable='between(t,{a-0.1:.2f},{b+0.25:.2f})'"
 open(f"{tmp}/t.txt","w").write(R["titulo"])
 open(f"{tmp}/t2.txt","w").write("Procure no Roblox!")
 vf = (f"[0:v]fps=30,split[a][b];[a]scale=-2:1920,crop=1080:1920,boxblur=28:3,eq=brightness=-0.1[bg];"
