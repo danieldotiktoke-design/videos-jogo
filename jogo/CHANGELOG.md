@@ -1,6 +1,24 @@
 # NOOB vs 999,999X MINER — histórico de melhorias
 
-Versão ao vivo (título): **v1.0** · Pendente de publicação: **v1.1**
+Versão ao vivo (título): **v1.2**
+
+## 2026-12-09 — v1.2: contagem para o próximo evento (PUBLICADA)
+
+**O que mudou**
+- O servidor publica `workspace:SetAttribute("ProximoEventoFim")` (horário do servidor) a cada espera do agendador de eventos (`SistemaEventos`).
+- Nova ficha no topo da tela (`EventosUI`): "Próximo evento em m:ss". Some enquanto um evento está ativo.
+- Sem mudança em saves, economia ou monetização.
+
+**Testado em Play**
+- Atributo definido, ficha visível com contagem correta; ao forçar um evento (`ForcarEvento = "baus"`) a ficha some. Console sem erros. Captura conferida.
+
+**Publicação:** feita via Alt+P no Studio (funcionou desta vez). Título `[v1.2]` e descrição com WHAT'S NEW v1.2 atualizados por Open Cloud e conferidos. A v1.1 (login diário) já estava no ar.
+
+**Ideias para a próxima vez**
+- Marcador (badge) no botão Metas quando houver novidade.
+- Conferir painéis em tela de celular (Device Simulator); a ficha nova fica logo abaixo da barra "Próxima área".
+- Missões diárias extras ligadas a eventos (ex.: abrir 3 baús).
+- Tradução da UI/descrição.
 
 ## 2026-12-08 — v1.1: recompensa de login diário (NÃO PUBLICADA)
 
