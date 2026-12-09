@@ -1,0 +1,42 @@
+# NOOB vs 999,999X MINER — histórico de melhorias
+
+Versão ao vivo (título): **v1.0** · Pendente de publicação: **v1.1**
+
+## 2026-12-08 — v1.1: recompensa de login diário (NÃO PUBLICADA)
+
+**O que mudou** (salvo no Roblox, versão 81 do place)
+- O servidor paga uma vez por dia, ao entrar, com ciclo de 7 dias: 2, 3, 4, 5, 6, 8 e 15 minutos da renda do nível.
+- Pular um dia volta ao dia 1. O dia vira à meia-noite de Brasília, como nas missões.
+- Aviso na tela ao receber e um quadro no topo de Metas > Missões com o dia do ciclo e o valor de amanhã.
+- Arquivos: `ConfigMeta`, `SistemaMissoes`, `MetasUI`.
+- Save: só campos opcionais novos em `Meta` (`LoginDia`, `LoginSeq`). `VERSAO_DADOS` continua 4.
+
+**Testado em Play**
+- Mesmo dia não paga; dias seguidos sobem a sequência; dia 7 e volta ao dia 1; dia pulado reinicia.
+- Save sem os campos, valores inválidos e data no futuro tratados. Sem erros no console. Painel conferido por captura.
+
+**Como testar**
+- Entrar no jogo, ver o aviso "Login diário" e abrir Metas > Missões.
+- Entrar de novo no mesmo dia não deve pagar.
+- Dica: `require` pelo executor de comandos usa outra cópia de `EstadoJogo`; para testar o estado do servidor, use um Script temporário durante o Play.
+
+**Publicação: não feita.** O Windows bloqueou o mouse do controle do computador (UIPI).
+Para publicar: na janela do Studio com o jogo aberto, `Arquivo > Publicar no Roblox` (Alt+P).
+Uma janela extra do Studio (tela inicial) ficou aberta e pode ser fechada.
+Título e descrição não foram alterados.
+
+Depois de publicar, usar o título `🪨 NOOB vs 🔥 999,999X MINER! [v1.1]` e trocar a seção WHAT'S NEW por:
+
+```
+🆕 WHAT'S NEW IN v1.1
+🔥 Daily login rewards: get free money every day you come back!
+📅 7-day streak with a big reward on day 7!
+📋 Check your streak and tomorrow's reward in the goals menu!
+```
+
+**Ideias para a próxima vez**
+- Publicar a v1.1 e atualizar título/descrição, se ainda estiver pendente (conferir com o dono).
+- Marcador (badge) no botão Metas quando houver novidade.
+- Conferir os painéis em tela de celular (Device Simulator).
+- A interface do jogo está em português, mas título e descrição são em inglês: avaliar tradução com o dono.
+- Contagem regressiva do próximo evento (Hora do Ouro, baú, Golem) na tela, se ainda não houver.
